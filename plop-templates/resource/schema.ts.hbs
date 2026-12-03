@@ -1,0 +1,10 @@
+import { z } from 'zod'
+
+// Replace these fields with the agreed backend contract before integration.
+export const {{camelCase name}}Schema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+})
+
+export const {{camelCase name}}ListSchema = z.object({ data: z.array({{camelCase name}}Schema) })
+export type {{pascalCase name}} = z.infer<typeof {{camelCase name}}Schema>

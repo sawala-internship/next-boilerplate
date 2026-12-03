@@ -1,0 +1,11 @@
+import { api } from '@/lib/api'
+
+import { {{camelCase name}}ListSchema } from '../schemas/{{name}}.schema'
+
+export const {{camelCase name}}Service = {
+  async list() {
+    if (!api) throw new Error('Configure NEXT_PUBLIC_API_BASE_URL for this resource.')
+    const response = await api.request('{{endpoint}}', {{camelCase name}}ListSchema)
+    return response.data
+  },
+}
