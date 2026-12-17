@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "accessibility-engineering": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "computedHash": "a707e1fa740914470fbc9544eb725e08e9c7816cafad6bd4ed5f4e0d44b23170",
+      "skillPath": "skills/accessibility-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "commit": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
+      "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

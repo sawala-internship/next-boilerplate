@@ -15,6 +15,7 @@ export default defineConfig([
     'test-results/**',
     'next-env.d.ts',
     '.generator-check/**',
+    '.agents/**',
   ]),
   {
     files: ['src/**/*.{ts,tsx}'],

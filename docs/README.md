@@ -16,4 +16,4 @@ This playbook describes the implemented boilerplate. Documents in `templates/` a
 | [COMMANDS](COMMANDS.md)           | Executable commands and expected behavior           |
 | [PROJECT_SETUP](PROJECT_SETUP.md) | Adapting the starter for a real project             |
 
-For a small bug, an issue and acceptance criteria are enough. For a larger feature, copy the relevant [PRD](templates/PRD.md), [technical spec](templates/TECHNICAL_SPEC.md), [UI spec](templates/UI_UX_SPEC.md), and [task plan](templates/TASKS.md) into a feature-specific documentation folder. Record durable tradeoffs with an [ADR](templates/ADR.md).
+For a small bug, an issue and acceptance criteria are enough. For a larger feature, copy the relevant [PRD](templates/PRD.md), [technical spec](templates/TECHNICAL_SPEC.md), [UI spec](templates/UI_UX_SPEC.md), [implementation plan](templates/PLAN.md), and [task list](templates/TASKS.md) into a feature-specific documentation folder. Record durable tradeoffs with an [ADR](templates/ADR.md).

@@ -8,6 +8,8 @@ To add a component, use the reviewed CLI version:
 pnpm dlx shadcn@4.23.1 add tooltip
 ```
 
+Check `src/components/ui` first, then shadcn/ui, and write a custom component only when neither has it. The full rule is in [AGENTS.md](../AGENTS.md) under "UI components", and the visual rules are under "Design quality".
+
 Review the added source and dependencies. Keep direct versions pinned and normalize class-name imports through `@/lib/utils`. Do not overwrite an already customized primitive without reviewing its diff. Run formatting, lint, type checking, and relevant UI checks afterwards.
 
 ## Visual conventions

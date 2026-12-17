@@ -8,3 +8,6 @@ next-env.d.ts
 *.tsbuildinfo
 .generator-check
 plop-templates/
+# Third-party skills stay as published
+.agents/skills/shadcn/
+.agents/skills/accessibility-engineering/

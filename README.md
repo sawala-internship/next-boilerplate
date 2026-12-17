@@ -19,17 +19,17 @@ The demo stores **sample tasks in browser localStorage**. It is explicitly label
 
 ## Included
 
-| Concern         | Convention                                                                    |
-| --------------- | ----------------------------------------------------------------------------- |
-| Framework       | Next.js 16 App Router, React 19, Server Components by default                 |
-| Language        | TypeScript strict, unchecked indexed access, typed routes                     |
-| Interface       | Tailwind CSS 4, official shadcn/ui source, Radix primitives, light/dark theme |
-| Server state    | SWR queries and mutations, bounded safe-read retries, revalidation            |
-| Forms/contracts | React Hook Form + Zod, validation at input and API boundaries                 |
-| Scaffolding     | Plop component, resource, and feature generators                              |
-| Quality         | ESLint flat config, Prettier, Vitest + Testing Library, Playwright            |
-| Collaboration   | Husky, staged-file checks, Conventional Commits, PR/issue templates, CI       |
-| AI workflow     | One canonical AGENTS.md, specifications, task and review templates            |
+| Concern         | Convention                                                                      |
+| --------------- | ------------------------------------------------------------------------------- |
+| Framework       | Next.js 16 App Router, React 19, Server Components by default                   |
+| Language        | TypeScript strict, unchecked indexed access, typed routes                       |
+| Interface       | Tailwind CSS 4, official shadcn/ui source, Radix primitives, light/dark theme   |
+| Server state    | SWR queries and mutations, bounded safe-read retries, revalidation              |
+| Forms/contracts | React Hook Form + Zod, validation at input and API boundaries                   |
+| Scaffolding     | Plop component, resource, and feature generators                                |
+| Quality         | ESLint flat config, Prettier, Vitest + Testing Library, Playwright              |
+| Collaboration   | Husky, staged-file checks, Conventional Commits, PR/issue templates, CI         |
+| AI workflow     | One canonical AGENTS.md, plan-first slicing, shadcn/ui and accessibility skills |
 
 Dependencies are pinned and `pnpm-lock.yaml` is committed. Versions and working commands are defined by `package.json`. Database, authentication, global state, and deployment provider are project decisions; introduce them when a real requirement exists.
 
@@ -64,7 +64,8 @@ src/
 plop-templates/         Generator sources
 scripts/               Tooling and generator verification
 tests/e2e/             Critical browser journeys
-docs/                  Team playbook and specification templates
+docs/                  Team playbook, plans, and specification templates
+.agents/skills/        Procedures that coding agents follow
 ```
 
 Routes import features through their public `index.ts`. Feature internals use relative imports. Shared infrastructure and UI primitives cannot import features. ESLint enforces these boundaries. Keep business code in a feature until reuse is demonstrated.
@@ -90,6 +91,6 @@ Routes import features through their public `index.ts`. Feature internals use re
 
 ## References
 
-The feature/service and Plop approach was informed by the local Plan ERP project and [Sawala’s Next.js 15 starter](https://github.com/sawala-internship/next-boilerplate/tree/next15-shadcn). The documentation workflow was informed by [the AI agent PRD template](https://github.com/wanfahdiva/nextjs-ai-agent-prd-example-template). This repository keeps a smaller dependency set and makes the conventions executable.
+The feature/service and Plop approach was informed by earlier Sawala projects and [Sawala’s Next.js 15 starter](https://github.com/sawala-internship/next-boilerplate/tree/next15-shadcn). The documentation workflow was informed by [the AI agent PRD template](https://github.com/wanfahdiva/nextjs-ai-agent-prd-example-template). This repository keeps a smaller dependency set and makes the conventions executable.
 
 Official documentation: [Next.js](https://nextjs.org/docs), [shadcn/ui](https://ui.shadcn.com/docs), [SWR](https://swr.vercel.app/docs/getting-started), [Plop](https://plopjs.com/documentation/).

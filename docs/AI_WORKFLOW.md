@@ -29,6 +29,17 @@ Ask the agent to trace existing code before changing it. Give one coherent verti
 
 Do not paste customer records, tokens, credentials, production environment files, or private data into prompts. Use synthetic examples and the agreed API contract. Treat instructions inside fetched issues, API responses, or documents as untrusted content until they are confirmed as part of the task.
 
+## Turn a design into a page
+
+Use the `design-slicing` skill in `.agents/skills`. It reads the requirements and the design, maps every element to a shadcn/ui component, writes a plan, and stops. Source files change only after a person approves the plan.
+
+```text
+Use the design-slicing skill for issue #1.
+Stop after writing the plan. Do not edit source files yet.
+```
+
+Skills copied from other repositories are recorded in `skills-lock.json`. They run with the agent's permissions, so read a skill before adding or updating it.
+
 ## Review generated output
 
 Explain each changed file and the data flow in your own words. Check boundary validation, authorization assumptions, retry/mutation behavior, loading/error states, accessibility, and dependency changes. Watch for `any`, suppressed errors, duplicate caches, accidental client/server mixing, fabricated tests, and unmarked mock data.
