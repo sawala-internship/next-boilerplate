@@ -1,0 +1,22 @@
+name: Feature
+description: Propose a bounded, reviewable feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and user outcome
+      description: Who needs this, and what should change?
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: Include success, failure, empty, and permission behavior where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Scope, contracts, and unknowns
+      description: Link specs/design/API contracts. Name blocking dependencies and their owners.

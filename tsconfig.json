@@ -1,89 +1,29 @@
 {
-  "compileOnSave": false,
   "compilerOptions": {
-    "allowJs": true,
-    "types": [
-      "jest",
-      "node"
-    ],
-    "alwaysStrict": true,
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "isolatedModules": true,
-    "jsx": "preserve",
-    "lib": [
-      "dom",
-      "es2017"
-    ],
-    "module": "esnext",
-    "moduleResolution": "node",
-    "removeComments": true,
-    "noEmit": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "resolveJsonModule": true,
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": false,
     "skipLibCheck": true,
     "strict": true,
-    "target": "esnext",
-    "baseUrl": ".",
-    "typeRoots": [
-      "./@types",
-      "./types",
-      "./node_modules/@types"
-    ],
-    "paths": {
-      "@components/*": [
-        "src/components/*"
-      ],
-      "@types/*": [
-        "@types/*"
-      ],
-      "@shared/*": [
-        "src/shared/*"
-      ],
-      "@styles/*": [
-        "src/shared/styles/*"
-      ],
-      "@jsons/*": [
-        "src/shared/jsons/*"
-      ],
-      "@intl/*": [
-        "src/shared/jsons/intl/*"
-      ],
-      "@static/*": [
-        "public/static/*"
-      ],
-      "@services/*": [
-        "src/services/*"
-      ],
-      "@hooks/*": [
-        "src/hooks/*"
-      ],
-      "@utils/*": [
-        "src/utils/*"
-      ],
-      "@*": [
-        "*"
-      ]
-    },
-    "incremental": true
+    "noUncheckedIndexedAccess": true,
+    "noFallthroughCasesInSwitch": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "paths": { "@/*": ["./src/*"] }
   },
-  "exclude": [
-    "dist",
-    ".next",
-    "out",
-    "node_modules",
-    "next.config.js",
-    "postcss.config.js",
-    "**/*.spec.ts",
-    "**/*.spec.tsx",
-    "**/*.test.ts",
-    "**/*.test.tsx",
-    "coverage"
-  ],
   "include": [
+    "next-env.d.ts",
     "**/*.ts",
-    "**/*.tsx"
-  ]
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": ["node_modules", ".generator-check"]
 }

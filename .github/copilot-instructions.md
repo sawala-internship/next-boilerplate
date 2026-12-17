@@ -1,0 +1,1 @@
+Read and follow the repository's root [AGENTS.md](../AGENTS.md). It is the canonical instruction source. Read the relevant docs and inspect the existing implementation before editing. Use pnpm and report only checks actually executed.

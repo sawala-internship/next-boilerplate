@@ -1,0 +1,6 @@
+---
+description: Canonical Sawala project conventions
+alwaysApply: true
+---
+
+Read and follow [AGENTS.md](../../AGENTS.md) in the repository root. It is the canonical instruction source; do not duplicate its rules here. Inspect the existing feature, use pnpm, and report actual validation results.

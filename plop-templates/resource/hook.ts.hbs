@@ -1,0 +1,15 @@
+'use client'
+
+import useSWR from 'swr'
+
+import { env } from '@/config/env'
+
+import { {{camelCase name}}Service } from '../services/{{name}}.service'
+
+export const {{camelCase name}}Keys = {
+  list: ['{{name}}', env.apiBaseUrl] as const,
+}
+
+export function use{{pascalCase name}}() {
+  return useSWR({{camelCase name}}Keys.list, () => {{camelCase name}}Service.list())
+}
